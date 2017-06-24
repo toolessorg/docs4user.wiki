@@ -15,6 +15,11 @@ Tooless基于人工智能训练原理,持续对每一个网页的内容进行分
 
 —— Tooless Team
 
-讨论QQ群： 485656641
+## 其他常见问题
+
+* 传送门：[安装说明及常见问题](https://github.com/toolessorg/docs4user/wiki/%E5%AE%89%E8%A3%85%E5%8F%8A%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
+* 讨论QQ群： 485656641
+
 ![](http://www.tooless.org/images/qq_group_qr.png)
 
