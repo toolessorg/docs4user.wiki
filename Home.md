@@ -20,7 +20,7 @@ Tooless用到的一些主要技术组件：
 * 结巴分词 的PHP/Python/C++版本
 * Yahoo NSFW、TensorFlow
 * ETCD、netData、ELK小集合
-* 其他一些网络库和Web前端库（经常换就不列举了）
+* 其他一些网络库和Web前端库（现学的前端，经常换就不列举了）
 
 
 问：既然托管在Github，为神马还不放出源代码？
