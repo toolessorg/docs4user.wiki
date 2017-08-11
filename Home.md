@@ -2,7 +2,7 @@
 ## 感谢关注Tooless！
 <img src="https://www.tooless.org/images/chromeui.png" width="240" align="left" height="auto" alt="Tooless界面示意图" />
 
-Tooless&reg;是一种新思路下的Web定向加速技术，专注于提升工程师、设计师等技术专业人群的网站和WebApp的访问速度及工作效率工具集。
+Tooless™ 是一种新思路下的Web定向加速技术，专注于提升工程师、设计师等技术专业人群的网站和WebApp的访问速度及工作效率工具集。
 
 其加速原理是实时分层多通道加速，——“只加速Web中当前可以有效加速的内容”，因此在网络连通性和传输速度上有可以感受到的一些提升。
 项目启动的时候，提出一句如同梦话般的“Tooless-秒开全世界”口号，虽然可能永远无法做到，但也充分说明了Tooless的初心。
