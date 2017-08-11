@@ -37,7 +37,7 @@ Tooless用到的一些主要技术组件：
 * 传送门：[安装说明及常见问题](https://github.com/toolessorg/docs4user/wiki/%E5%AE%89%E8%A3%85%E5%8F%8A%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 * 传送门：[Tooless主页](https://www.tooless.org/)
 * 讨论QQ群： 485656641
-* 私底下联系QQ：730037 （团队里的#1程序员兼通讯兵）
+* 私底下联系QQ：730037 （团队里的#1程序员兼通讯员）
 
 ![](http://www.tooless.org/images/qq_group_qr.png)
 
