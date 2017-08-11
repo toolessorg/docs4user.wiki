@@ -1,10 +1,12 @@
 
-
 ## 感谢关注Tooless！
+<img src="https://www.tooless.org/images/chromeui.png" width="240" align="left" height="auto" alt="Tooless界面示意图" />
 
-Tooless&reg;是新一代的Web定向加速技术，专注于提升工程师、设计师等技术专业人群的网站访问速度及工作效率。
+Tooless&reg;是新一代的Web定向加速技术，专注于提升工程师、设计师等技术专业人群的网站和WebApp的访问速度及工作效率工具集。
 
 其加速原理是实时多分层多通道加速，——“只加速Web中当前可以有效加速的内容”，因此在网络连通性和传输速度上有所提升。
+项目启动的时候，提出一句如同梦话般的“Tooless-秒开全世界”口号，虽然可能永远无法做到，但也充分说明了Tooless团队的初心。
+
 Tooless遵循《中国互联网网络安全管理办法》规定，并不会对“涉政、涉黄、敏感”等工程技术和设计创意以外的内容进行服务。
 
 Tooless基于人工智能训练原理,持续对每一个网页的内容进行分辨，但诚然目前仍无法做到100%的“敏感”内容过滤。
@@ -18,8 +20,9 @@ Tooless基于人工智能训练原理,持续对每一个网页的内容进行分
 ## 其他常见问题
 
 * 传送门：[安装说明及常见问题](https://github.com/toolessorg/docs4user/wiki/%E5%AE%89%E8%A3%85%E5%8F%8A%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
-
+* 传送门：[Tooless主页](https://www.tooless.org/)
 * 讨论QQ群： 485656641
+* 创始人QQ： 730037
 
 ![](http://www.tooless.org/images/qq_group_qr.png)
 
